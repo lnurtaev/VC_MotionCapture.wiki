@@ -22,8 +22,9 @@ Prof. Dr. Arnulph Fuhrmann - Leiter des [Verbundprojekt AVASAG – gemeinsam fü
 
 [Martin Eisemann](https://graphics.tu-bs.de/people/eisemann) - Professor der TU Braunschweig
 
-[Jens Maiero](https://www.h-brs.de/de/arvrnrw-augmented-und-virtual-reality-der-hochschullehre) - Post-Doc am Fachbereich Informatik und Institute of Visual Computing
-Projekt AR/VR
+[Jens Maiero](https://www.h-brs.de/de/arvrnrw-augmented-und-virtual-reality-der-hochschullehre) - Post-Doc am Fachbereich Informatik und Institute of Visual Computing Projekt AR/VR
+
+[TriCAT](https://www.tricat.net/kontakt/) - Virtuelle 3D Lern- und Arbeitswelten 3D Academy & Classroom
 
 
 
