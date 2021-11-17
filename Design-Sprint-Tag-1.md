@@ -22,4 +22,6 @@ Der nächste Schritt war die Erstellung einer Map, die aufzeigte welchen Weg die
 
 Es wurden danach von jedem Teammitglied zwei „how-might-we“ Fragen selektiert, die für ihn wichtig sind und während der Konzeptentwicklung geklärt werden sollten. Die vier HMW-Fragen wurden in den Ablauf der Map platziert. Durch die Fragen konnte ein Bereich in der Map eingegrenzt werden, auf welchen der Fokus des Projekts gesetzt wird. Diese Target Area lag in der Map mittig mit dem Fokus auf der Nutzung des Motion Capture Systems und Erstellung von Lehrinhalten durch Lehrkräfte.
 
-Für die Gestaltung einer Sketch sollte jedes Teammitglied Notizen und Ideen zu den bisherigen Inhalten aufschreiben bzw. aufzeichnen. So sollte eine Idee in 8 verschiedenen Sketches unter dem Begriff „Crazy 8“ festgehalten werden. Die endgültige Sketch jedes Mitglieds wurde auf drei Zeichnungen mit jeweiliger Funktionalität unterteilt.
+Für die Gestaltung einer Sketch sollte jedes Teammitglied Notizen und Ideen zu den bisherigen Inhalten aufschreiben bzw. aufzeichnen. So sollte eine Idee in 8 verschiedenen Sketches unter dem Begriff „Crazy 8“ festgehalten werden. Daraufhin hat jedes Mitglied ein 3-Step-Concept erstellt. Auf jedem der drei Screens wurde eine wichtige Funktionalität abgebildet.
+
+Diese 3-Step-Concepts dienten als Grundlage für eine Lösung und den 2. Design Sprint Tag.
