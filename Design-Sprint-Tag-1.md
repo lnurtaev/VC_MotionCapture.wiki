@@ -14,9 +14,10 @@ Aus den gesammelten Zielen wurde folgende Sprintfragen ausgewählt:
 * Können wir die Benutzung der Anwendung für Lehrkräfte verständlich gestalten?
 
 
-Der nächste Schritt war die Erstellung einer User Journey Map, die aufzeigte welchen Weg die Nutzer der Anwendung vom Start bis zum Ende durchlaufen werden. Als Nutzer wurden Lehrkräfte, Lernende und wir (als Entwickler) festgelegt. Daraufhin wurden Ziele und die einzelnen Schritte definiert.
+Der nächste Schritt war die Erstellung einer Map, die aufzeigte welchen Weg die Nutzer der Anwendung vom Start bis zum Ende durchlaufen werden. Als Nutzer wurden Lehrkräfte, Lernende und wir (als Entwickler) festgelegt. Daraufhin wurden Ziele und die einzelnen Schritte definiert.
 
-##User Journey Map
+##Map
+
 
 Es wurden danach von jedem Teammitglied zwei „how-might-we“ Fragen selektiert, die für ihn wichtig sind und während der Konzeptentwicklung geklärt werden sollten. Die vier HMW-Fragen wurden in den Ablauf der Map platziert. Durch die Fragen konnte ein Bereich in der Map eingegrenzt werden, auf welchen der Fokus des Projekts gesetzt wird. Dieser lag in der Map mittig.
 
