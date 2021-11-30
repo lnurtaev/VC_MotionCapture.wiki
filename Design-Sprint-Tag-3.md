@@ -23,18 +23,18 @@ Für eine geeignete Lösung der Implementierung der 3D Modelle wurden kostenfrei
 Für den 4. Design Sprint Tag wurden Personen für Nutzerinterviews gesucht und angeschrieben, um den Prototypen zu testen. Da am 4. Design Sprint Tag ein Termin für die Einführung in das Motion Capture Studio am Campus Gummersbach statt findet, wurden die Termine für die Interviews nach dem 8.12. verschoben. Es wurden überwiegend mehrere Sportlehrer aus verschiedenen Schulen in Gummersbach und Köln angeschrieben. Desweiteren wurden zusätzlich Bekannte angeschrieben, um genügend Durchführungen der Interviews zu erhalten.
 Der Ablauf der Interviews soll wie folgt aussehen:
 ### Vorstellung:
-Vorstellung unseres Teams
-Vorstellung unseres Ziels
-Person stellt sich vor
+* Vorstellung unseres Teams
+* Vorstellung unseres Ziels
+* Person stellt sich vor
 
 ### Aufgaben:
-Suche im Prototypen nach einer Pose und betrachte Sie von allen Seiten.
-Erstelle ein neues Lehrvideo mit allen möglichen Elementen.
+* Suche im Prototypen nach einer Pose und betrachte Sie von allen Seiten.
+* Erstelle ein neues Lehrvideo mit allen möglichen Elementen.
 
 ### Fragen:
-Ist die Bedienung für die Bewältigung der Aufgaben verständlich?
-Gibt es Funktionen, die hinzugefügt werden müssen?
-Trifft die Aktion ein, die Sie beim Klicken der Buttons erwartet haben?
-Fanden Sie etwas besonders gut/schlecht?
-Kennen Sie Anwendungen, die ähnliche Funktionen haben?
-Können Sie sich vorstellen die Anwendung im Lehrkontext zu verwenden? Ist sie hilfreich?
+* Ist die Bedienung für die Bewältigung der Aufgaben verständlich?
+* Gibt es Funktionen, die hinzugefügt werden müssen?
+* Trifft die Aktion ein, die Sie beim Klicken der Buttons erwartet haben?
+* Fanden Sie etwas besonders gut/schlecht?
+* Kennen Sie Anwendungen, die ähnliche Funktionen haben?
+* Können Sie sich vorstellen die Anwendung im Lehrkontext zu verwenden? Ist sie hilfreich?
