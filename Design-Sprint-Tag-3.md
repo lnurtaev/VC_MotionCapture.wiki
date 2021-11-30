@@ -3,8 +3,8 @@ Am 3. Design Sprint Tag wurde ein Prototyp anhand des Storyboards aus dem Design
 
 # Prototyp Version 1 und erste Probleme
 Die Aufgabenverteilung der ersten Tageshälfte sah wie folgt aus:
-Tristan: Vorbereitung der Screenerstellung
-Lali: Aussuchen der 3D Modelle und Import in Figma
+* Tristan: Vorbereitung der Screenerstellung
+* Lali: Aussuchen der 3D Modelle und Import in Figma
 
 Die einzelnen Screens mit den wichtigen Funktionen wurden zunächst skizziert und geordnet. Währenddessen wurde nach einer Lösung gesucht, um 3D Modelle mit Bewegungen in Figma darzustellen. 
 Die erste Methode war eine Darstellung mittels Javascript Code im Webbrowser. Über die Bibliothek three.js können 3D Modelle eingelesen und dargestellt werden. Bei der Durchführung mittels three.js kam es jedoch immer wieder zu Problemen, da man sich zunächst in die Funktionen der Bibliothek reinlesen musste. Da dies zu zeitaufwändig wäre, wurde nach einer anderen Lösung gesucht. 
