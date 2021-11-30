@@ -16,7 +16,7 @@ Die Fertigstellung des Prototypen wurde auf weitere Tage verschoben.
 
 
 # Prototyp Version 2
-Für eine geeignete Lösung der Implementierung der 3D Modelle wurden kostenfreie Modelle auf den Seiten free[free3d](https://free3d.com/) und sketchfab[sketchfab](https://sketchfab.com/feed) im fbx und obj Format ausgewählt und runtergeladen. Diese konnten im Design Tool für 3D Modelle Spline importiert werden. Die Ausgabe konnte über Spline mittels eines Codes auf andere Seiten eingebettet werden. Der IFrame Code wurde in Figma über das Plugin Anima eingefügt. So konnten 3D Modelle im Figma Prototypen angezeigt und interaktiv gedreht und angeschaut werden. Die Ausführung des Prototypen erfolgt so über Anima und enthält die wichtigste Funktion - das interaktive Betrachten eines 3D Modells. Leider ist eine Darstellung einer Bewegung über Spline nicht möglich, weswegen nur Standbilder verwendet wurden.
+Für eine geeignete Lösung der Implementierung der 3D Modelle wurden kostenfreie Modelle auf den Seiten [free3d](https://free3d.com/) und [sketchfab](https://sketchfab.com/feed) im fbx und obj Format ausgewählt und runtergeladen. Diese konnten im Design Tool für 3D Modelle Spline importiert werden. Die Ausgabe konnte über Spline mittels eines Codes auf andere Seiten eingebettet werden. Der IFrame Code wurde in Figma über das Plugin Anima eingefügt. So konnten 3D Modelle im Figma Prototypen angezeigt und interaktiv gedreht und angeschaut werden. Die Ausführung des Prototypen erfolgt so über Anima und enthält die wichtigste Funktion - das interaktive Betrachten eines 3D Modells. Leider ist eine Darstellung einer Bewegung über Spline nicht möglich, weswegen nur Standbilder verwendet wurden.
 
 
 # Vorbereitung Nutzerinterviews
