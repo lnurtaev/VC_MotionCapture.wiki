@@ -28,8 +28,12 @@ Der Ablauf der Interviews soll wie folgt aussehen:
 * Person stellt sich vor
 
 ### Aufgaben:
-* Suche im Prototypen nach einer Pose und betrachte Sie von allen Seiten.
-* Erstelle ein neues Lehrvideo mit allen möglichen Elementen.
+Erstelle ein neues Video indem du:
+1. einen Clip auswählst und ihn von allen Seiten betrachtest
+2. füge einen zweiten Clip hinzu
+3. nimm eine Audio auf und füge sie hinzu
+4. füge Text hinzu
+5. stelle es fertig, indem du Titel und Text ergänzt
 
 ### Fragen:
 * Ist die Bedienung für die Bewältigung der Aufgaben verständlich?
