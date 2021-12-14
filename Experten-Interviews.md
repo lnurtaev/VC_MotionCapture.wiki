@@ -26,7 +26,14 @@ Prof. Dr. Arnulph Fuhrmann - Leiter des [Verbundprojekt AVASAG – gemeinsam fü
 
 [TriCAT](https://www.tricat.net/kontakt/) - Virtuelle 3D Lern- und Arbeitswelten 3D Academy & Classroom
 
+# Interview Ergebnisse
 
+Während den Interviews wurden so genannte "How Might We" (HMW) Fragen festgehalten, welche aus den Interviews resultierende neue Perspektiven auf die Thematik darstellen. Diese Fragen werden im nachfolgenden nach Interview-Partner sortiert.
+
+## Stefan Grünvogel
+
+Die HMW des Interviews mit Stefan Grünvogel wurden im Miro Board des Projekts notiert und hier als Screenshot hinterlegt.
+![Interview Gruenvogel HMW - Miro Screenshot](https://github.com/lnurtaev/VC_MotionCapture/blob/main/Wiki_Bilder/interview_hmw_gruenvogel.png)
 
 
 
