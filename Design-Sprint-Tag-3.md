@@ -1,7 +1,8 @@
 Am 3. Design Sprint Tag wurde ein Prototyp anhand des Storyboards aus dem Design Sprint Tag 2 erstellt. Für die Erstellung wurde das Tool Figma ausgewählt, da es viele nützliche Plugins enthält und einen interaktiven Durchlauf durch die Screens ermöglicht.
 [Figma Prototyp](https://www.figma.com/file/Zh0yUSixSp6SHQJWpZEBE2/VC-Prototyp?node-id=0%3A1)
 
-# Prototyp Version 1 und erste Probleme
+# Prototyp 
+## Version 1 und erste Probleme
 Die Aufgabenverteilung der ersten Tageshälfte sah wie folgt aus:
 * Tristan: Vorbereitung der Screenerstellung
 * Lali: Aussuchen der 3D Modelle und Import in Figma
@@ -15,7 +16,7 @@ In der zweiten Hälfte des Tages wurde die Entscheidung getroffen vorübergehend
 Die Fertigstellung des Prototypen wurde auf weitere Tage verschoben.
 
 
-# Prototyp Version 2
+## Version 2
 Für eine geeignete Lösung der Implementierung der 3D Modelle wurden kostenfreie Modelle auf den Seiten [free3d](https://free3d.com/) und [sketchfab](https://sketchfab.com/feed) im fbx und obj Format ausgewählt und runtergeladen. Diese konnten im Design Tool für 3D Modelle Spline importiert werden. Die Ausgabe konnte über Spline mittels eines Codes auf andere Seiten eingebettet werden. Der IFrame Code wurde in Figma über das Plugin Anima eingefügt. So konnten 3D Modelle im Figma Prototypen angezeigt und interaktiv gedreht und angeschaut werden. Die Ausführung des Prototypen erfolgt so über Anima und enthält die wichtigste Funktion - das interaktive Betrachten eines 3D Modells. Leider ist eine Darstellung einer Bewegung über Spline nicht möglich, weswegen nur Standbilder verwendet wurden.
 
 
