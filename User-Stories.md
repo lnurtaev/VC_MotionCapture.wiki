@@ -137,7 +137,60 @@ _szenario 1 : 3d-avatar repräsentiert akteur in ausgewähltem videoinhalt_
 
 _szenario 1 : kursteilnehmer sieht einen videoinhalt ein_  
 **given** der kursteilnehmer hat einen gültigen account  
-**and** der kursteilnehmre ist mit diesem account angemeldet  
+**and** der kursteilnehmer ist mit diesem account angemeldet  
 **and** der kursteilnehmer hat einen videoinhalt ausgewählt  
 **when** der kursteilnehmer mit dem video interagiert  
 **then** reagiert das dargestellte video auf diese interaktion
+
+### **title: Kursleiter erstellt Textinhalt**
+**as a** kursleiter,   
+**i want** Textinhalt erstellen und einfügen,  
+**so that** das Lehrvideo verständlicher ist.
+
+szenario 1: Kursleiter erstellt einen Textinhalt_
+**given** der Kursleiter hat einen gültigen account  
+**and** der Kursleiter ist mit diesem account angemeldet  
+**and** der Kursleiter einen neuen Videoinhalt erstellt
+**when** der Kursleiter einen Text eintippt
+**and** der Kursleiter den Text speichert
+**and** der Kursleiter den Text in der Timeline einfügt
+**then** wird der erstellte Textinhalt im Video eingebunden
+
+### **title: Kursleiter erstellt Audiodatei**
+**as a** kursleiter,   
+**i want** Audiodatei erstellen und einfügen,  
+**so that** das Lehrvideo verständlicher ist.
+
+szenario 1: Kursleiter erstellt eine Audiodatei_
+**given** der Kursleiter hat einen gültigen account  
+**and** der Kursleiter ist mit diesem account angemeldet  
+**and** der Kursleiter einen neuen Videoinhalt erstellt
+**when** der Kursleiter das Mikrofonsymbol zur Aufnahme verwendet
+**and** der Kursleiter die Audiodatei speichert
+**and** der Kursleiter die Audiodatei in der Timeline einfügt
+**then** wird die erstellte Audiodatei im Video eingebunden
+
+### **title: Kursleiter sieht interaktive Vorschau eines Clips**
+**as a** kursleiter,   
+**i want** eine interaktive Vorschau eines Clips ansehen,  
+**so that** ich den Inhalt des Clips erfahre.
+
+szenario 1: Kursleiter sieht interaktive Vorschau eines Clips_
+**given** der Kursleiter hat einen gültigen account  
+**and** der Kursleiter ist mit diesem account angemeldet  
+**and** der Kursleiter einen neuen Videoinhalt erstellt
+**when** der Kursleiter einen Clip auswählt
+**then** sieht der Kursleiter eine interaktive Vorschau des Clips in einem Fenster
+
+### **title: Kursleiter sieht Motion Capture Daten ein**
+**as a** kursleiter,   
+**i want** eine erstellte Motion Capture Daten als Clips einsehen,  
+**so that** ich aus den Clips ein Videoinhalt erstellen kann.
+
+szenario 1: Kursleiter sieht Motion Capture Daten ein_
+**given** der Kursleiter hat einen gültigen account  
+**and** der Kursleiter ist mit diesem account angemeldet 
+**and** der Kursleiter einen neuen Videoinhalt erstellt 
+**when** sich in der Datenbank aufgenommene Motion Capture Daten befinden
+**then** sieht Kursleiter Motion Capture Daten ein
+
