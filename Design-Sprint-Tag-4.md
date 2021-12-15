@@ -28,16 +28,4 @@ Die Interviews wurden wie folgt ausgewertet:
 
 Anhand dieser Auswertung können weitere Änderungen am Prototypen vorgenommen und Anforderungen weiter spezifiziert werden.
 
-## BDD/Backlogs
-Des Weiteren konnten anhand der Auswertung und der Anforderungen User Storiey anhand von Backlogs erstellt werden.
-Diese wurden anhand des mittels des Behavior Driven Developments durch folgendes Template erstellt:
-**title: template**
-as a actor ,
-i want thing ,
-so that benefit .
-szenario 1 : example
-given context
-and more context
-when action
-then consequence
-Diese sind unter Issues mit dem Label "Backlog" zu finden.
+Zudem wurden Stakeholder, Anforderungen und User Stories in Form von Backlogs definiert.
