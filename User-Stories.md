@@ -194,3 +194,23 @@ szenario 1: Kursleiter sieht Motion Capture Daten ein_
 **when** sich in der Datenbank aufgenommene Motion Capture Daten befinden  
 **then** sieht Kursleiter Motion Capture Daten ein
 
+### **title: Kursleiter passt Cliplänge an**
+**as a** kursleiter,   
+**i want** die Länge eines Clips anpassen,  
+**so that** der Clip kürzer oder länger angezeigt wird
+
+szenario 1: Kursleiter schneidet einen Clip kurz_  
+**given** der Kursleiter hat einen gültigen account  
+**and** der Kursleiter ist mit diesem account angemeldet   
+**and** der Kursleiter einen neuen Videoinhalt erstellt   
+**and** der Kursleiter einen Clip auswählt  
+**when** der Kursleiter den Clip auf der Timeline an einer bestimmten Stelle trimmt
+**then** ist der Clip verkürzt worden
+
+szenario 2: Kursleiter zieht einen Clip in die Länge/Kürze_  
+**given** der Kursleiter hat einen gültigen account  
+**and** der Kursleiter ist mit diesem account angemeldet   
+**and** der Kursleiter einen neuen Videoinhalt erstellt   
+**and** der Kursleiter einen Clip auswählt  
+**when** der Kursleiter den Clip auf der Timeline lang oder kurz zieht
+**then** ist der Clip verkürzt und in schneller Geschwindigkeit oder verlängert und in kurzer Geschwindigkeit
