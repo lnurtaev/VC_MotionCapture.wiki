@@ -1,9 +1,9 @@
-Am ersten Tag des Designsprints wurde der Nutzungskontext eingegrenzt und die Richtung des Projektes bestimmt, indem Long-Term-Goals und Sprintfragen definiert werden. Dafür formulierte jedes Teammitglied einige Long-Term-Goals, die aufzeigen, was das Projekt in zwei Jahren ermöglichen soll. Da das Team sich noch nicht festgelegt hatte, in welchem Lehrkontext und mit welchen Mitteln das Projekt entstehen sollte, fokussieren sich die gesammelten Ziele größtenteils auf eine leichte Nutzung eines allgemeinen Motion Capture Systems für Lehrkräfte und Schüler. 
+Am ersten Tag des Designsprints wurde der Nutzungskontext "Motion Capture for E-Learning" eingegrenzt und die Richtung des Projektes bestimmt, indem Long-Term-Goals und Sprintfragen definiert werden. Dafür formulierte jedes Teammitglied einige Long-Term-Goals, die aufzeigen, was das Projekt in zwei Jahren ermöglichen soll. Da das Team sich noch nicht festgelegt hatte, in welchem Lehrkontext und mit welchen Mitteln das Projekt entstehen sollte, fokussieren sich die gesammelten Ziele größtenteils auf eine leichte Nutzung eines allgemeinen Motion Capture Systems für Lehrkräfte und Schüler.
 
 Aus den gesammelten Zielen wurde folgendes Long-Term-Goal ausgewählt:
 ## Long-Term-Goal
 
-* In 2 Jahren kann MoCap leicht zugänglich und bedienbar im Lehrkontext genutzt werden
+* In 2 Jahren kann Motion Capture leicht zugänglich und bedienbar im Lehrkontext genutzt werden
 
 Als Nächstes hat jedes Teammitglied Sprintfragen verfasst, mit der Überlegung welche Risiken bei der Erfüllung des Long-Term-Goals entstehen könnten. Aus den Sprintfragen wurden letztendlich drei ausgewählt, wobei eine die höchste Priorität hat. Der Fokus der Fragen lag dabei auf dem Mehrwert und der Benutzung der Anwendung im Lehrkontext.
 
