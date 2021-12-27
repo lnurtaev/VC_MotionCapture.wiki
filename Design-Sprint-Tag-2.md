@@ -24,5 +24,6 @@ Da sich unsere Target Area in der User Journey Map auf die Benutzung des Systems
 ![User Test Flows](https://github.com/lnurtaev/VC_MotionCapture/blob/main/Wiki_Bilder/UserTestFlow.png)
 
 ## Storyboarding
-Auf Grundlage der einzelnen Schritte aus dem gewählten User Test Flow wurde ein Storyboard erstellt. Jeder Schritt wurde in einen der 8 Screens im Storyboard eingefügt. Die Screens wurden dann mit Ausschnitten der Skizzen aus den 3-Step-Concepts gefüllt und zum Teil neu gemalt.
+Auf Grundlage der einzelnen Schritte aus dem gewählten User Test Flow wurde ein Storyboard erstellt. Jeder Schritt wurde in einen der 8 Screens im Storyboard eingefügt. Die Screens wurden dann mit Ausschnitten der Skizzen aus den 3-Step-Concepts gefüllt und zum Teil neu gemalt. Im Storyboard wird angezeigt, welche Screens bei der Erstellung des Prototyps berücksichtigt werden sollen und somit auch welche Screens der Nutzer beim Testen des Prototyps durchläuft. Dabei wurde sich auf die Sicht aus der Lehrenden wie im User Test Flow fokussiert.
+![Storyboard](https://github.com/lnurtaev/VC_MotionCapture/blob/main/Wiki_Bilder/storyboard.jpg)
 Das Storyboard dient als Grundlage für den Prototypen im Design Sprint Tag 3.
