@@ -24,4 +24,6 @@ Es wurden danach von jedem Teammitglied zwei „how-might-we“ Fragen selektier
 
 Für die Gestaltung einer Sketch sollte jedes Teammitglied Notizen und Ideen zu den bisherigen Inhalten aufschreiben bzw. aufzeichnen. So sollte eine Idee in 8 verschiedenen Sketches unter dem Begriff „Crazy 8“ festgehalten werden. Daraufhin hat jedes Mitglied ein 3-Step-Concept erstellt. Auf jedem der drei Screens wurde eine wichtige Funktionalität abgebildet.
 
+Das Team hat sich bei der Erstellung von des 3-Step-Concepts und für die Durchführung des ganzen Projekts auf Motion Capture Inhalte festgelegt, die Sportübungen zeigen. Durch eine Darstellung von 3-D Modellen, die Situps, Liegestützen und Kniebeugen ausführen, kommt das Erfassen von Bewegungsabläufen am Besten zur Geltung.
+
 Diese 3-Step-Concepts dienten als Grundlage für eine Lösung und den 2. Design Sprint Tag.
