@@ -20,7 +20,7 @@ Der nächste Schritt war die Erstellung einer Map, die aufzeigte welchen Weg die
 
 ![Map](https://github.com/lnurtaev/VC_MotionCapture/blob/b797f0e3eee6679876f96b1b6ba2694f801a667a/Wiki_Bilder/user_journey_map.png)
 
-Es wurden danach von jedem Teammitglied zwei „how-might-we“ Fragen selektiert, die für ihn wichtig sind und während der Konzeptentwicklung geklärt werden sollten. Die vier HMW-Fragen wurden in den Ablauf der Map platziert. Durch die Fragen konnte ein Bereich in der Map eingegrenzt werden, auf welchen der Fokus des Projekts gesetzt wird. Diese Target Area lag in der Map mittig mit dem Fokus auf der Nutzung des Motion Capture Systems und Erstellung von Lehrinhalten durch Lehrkräfte.
+Es wurden danach von jedem Teammitglied zwei „how-might-we“ Fragen selektiert, die für ihn wichtig sind und während der Konzeptentwicklung geklärt werden sollten. Die vier HMW-Fragen wurden in den Ablauf der Map platziert. Durch die Fragen konnte ein Bereich in der Map eingegrenzt werden, auf welchen der Fokus des Projekts gesetzt wird. Diese Target Area lag in der Map mittig mit dem Fokus auf der Nutzung des Motion Capture Systems und Erstellung von Lehrinhalten durch Lehrkräfte. So überschneidet sich die Target Area mit dem Long Term Goal, da eine leichte Bedienung des Systems im Vordergrund steht.
 
 Für die Gestaltung einer Sketch sollte jedes Teammitglied Notizen und Ideen zu den bisherigen Inhalten aufschreiben bzw. aufzeichnen. So sollte eine Idee in 8 verschiedenen Sketches unter dem Begriff „Crazy 8“ festgehalten werden. Daraufhin hat jedes Mitglied ein 3-Step-Concept erstellt. Auf jedem der drei Screens wurde eine wichtige Funktionalität abgebildet.
 
