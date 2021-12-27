@@ -19,7 +19,7 @@ Die Entscheidung basierte auf folgenden Gründen:
 
 ## User Test Flow
 Auf Basis des ausgewählten Konzepts und unter Berücksichtigung der Sprint Fragen hat jedes Teammitglied einen User Test Flow erstellt. In sechs Schritten sollte der Benutzerablauf für das zu erstellende System beschrieben werden und das Team musste sich für einen User Test Flow entscheiden. Es entstand ein Problem bei der Entscheidung, da sich ein Mitglied auf die Benutzung durch Lehrende fokussiert hat und das andere Mitglied auf die Benutzung durch Lernende. So entstanden zwei Test Flows aus unterschiedlichen Perspektiven. 
-Da sich unsere Target Area in der User Journey Map auf die Benutzung des Systems durch Lehrende fokussiert hat und die Sprintfragen berücksichtigt wurden, haben wir uns für den User Test Flow aus Perspektive der Lehrenden entschieden.
+Da sich unsere Target Area in der User Journey Map auf die Benutzung des Systems durch Lehrende fokussiert hat und die Sprintfragen berücksichtigt wurden, haben wir uns für den User Test Flow aus Perspektive der Lehrenden entschieden und somit die untere Variante aus beiden Flows ausgewählt.
 
 ![User Test Flows](https://github.com/lnurtaev/VC_MotionCapture/blob/main/Wiki_Bilder/UserTestFlow.png)
 
