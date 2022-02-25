@@ -1,3 +1,5 @@
+# Visual Computing Projekt   Motion Capture for E Learning
+
 In diesem Wiki sollen die Arbeitsschritte und Ergebnisse des Projekts im Schwerpunkt “Visual Computing” festgehalten werden.
 
 **Das Projekt wird Betreut von:**
