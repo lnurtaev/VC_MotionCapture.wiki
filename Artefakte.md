@@ -1,0 +1,1 @@
+Hier wird eine Übersicht über alle Artefakte geboten
