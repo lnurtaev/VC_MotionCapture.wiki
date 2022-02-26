@@ -15,3 +15,4 @@
 * [Designsprint Tag 4](https://github.com/lnurtaev/VC_MotionCapture/wiki/Design-Sprint-Tag-4)
 * [Anforderungsmanagement](https://github.com/lnurtaev/VC_MotionCapture/wiki/Anforderungsmanagement)
   + [User Stories](https://github.com/lnurtaev/VC_MotionCapture/wiki/User-Stories)
+* [Marktrecherche](https://github.com/lnurtaev/VC_MotionCapture/wiki/Marktrecherche)
