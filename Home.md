@@ -38,5 +38,7 @@ Der Einsatz von motion tracking ist sinnvoll, um einen einfachen Zugang zur Erst
 
 - [Prozessdokumentation](https://github.com/lnurtaev/VC_MotionCapture/wiki/Prozessdokumentation)
 - [Artefakte](https://github.com/lnurtaev/VC_MotionCapture/wiki/Artefakte)
+- [Gliederung](https://github.com/lnurtaev/VC_MotionCapture/Wiki_Files/Gliederung.pdf)
+- [Zwischenpräsentation](https://github.com/lnurtaev/VC_MotionCapture/Wiki_Files/Zwischenpräsentation.pdf)
 - Abschlusspräsentation (TBD)
 - Dokumentation (TBD)
