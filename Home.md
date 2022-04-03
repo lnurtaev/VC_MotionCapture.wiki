@@ -38,8 +38,6 @@ Der Einsatz von motion tracking ist sinnvoll, um einen einfachen Zugang zur Erst
 - [Expose](https://github.com/lnurtaev/VC_MotionCapture/blob/main/Wiki_Files/Expose.pdf)
 - [Prozessdokumentation](https://github.com/lnurtaev/VC_MotionCapture/wiki/Prozessdokumentation)
 - [Artefakte](https://github.com/lnurtaev/VC_MotionCapture/wiki/Artefakte)
-- [Gliederung](https://github.com/lnurtaev/VC_MotionCapture/blob/main/Wiki_Files/Gliederung.pdf)
-- [Zwischenpräsentation](https://github.com/lnurtaev/VC_MotionCapture/blob/main/Wiki_Files/Zwischenpräsentation.pdf)
 - [Abschlusspräsentation](https://github.com/lnurtaev/VC_MotionCapture/blob/main/Wiki_Files/Präsentation.pdf)
 - [Dokumentation](https://github.com/lnurtaev/VC_MotionCapture/blob/main/Projekt1_Dokumentation.pdf)
 - [Arbeitsmatrix](https://github.com/lnurtaev/VC_MotionCapture/blob/main/Arbeitsmatrix.pdf)
