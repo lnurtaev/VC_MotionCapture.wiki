@@ -35,7 +35,7 @@ Der Einsatz von motion tracking ist sinnvoll, um einen einfachen Zugang zur Erst
 - Einarbeitung in das motion tracking-System des AMI und Animierung von Avataren für das E-Learning-Szenario
 
 ## Prozess und Ergebnisse
-
+- [Expose](https://github.com/lnurtaev/VC_MotionCapture/blob/main/Wiki_Files/Expose.pdf)
 - [Prozessdokumentation](https://github.com/lnurtaev/VC_MotionCapture/wiki/Prozessdokumentation)
 - [Artefakte](https://github.com/lnurtaev/VC_MotionCapture/wiki/Artefakte)
 - [Gliederung](https://github.com/lnurtaev/VC_MotionCapture/blob/main/Wiki_Files/Gliederung.pdf)
