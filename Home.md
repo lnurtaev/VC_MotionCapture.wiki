@@ -46,4 +46,4 @@ Der Einsatz von motion tracking ist sinnvoll, um einen einfachen Zugang zur Erst
 - Evaluation der Ergebnisse
 
 ### Prozess und Ergebnisse
-* [Ergebnisse](https://github.com/lnurtaev/VC_MotionCapture/wiki/Projekt-2:-Enwticklung)
+* [Ergebnisse](https://github.com/lnurtaev/VC_MotionCapture/wiki/Projekt-2:-Entwicklung)
