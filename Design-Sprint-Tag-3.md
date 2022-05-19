@@ -1,5 +1,6 @@
 Am 3. Design Sprint Tag wurde ein Prototyp anhand des Storyboards aus dem Design Sprint Tag 2 erstellt. Für die Erstellung wurde das Tool Figma ausgewählt, da es viele nützliche Plugins enthält und einen interaktiven Durchlauf durch die Screens ermöglicht.
-[Figma Prototyp](https://www.figma.com/file/Zh0yUSixSp6SHQJWpZEBE2/VC-Prototyp?node-id=0%3A1)
+
+[Figma Prototyp](https://mocap.animaapp.io/desktop-1)
 
 # Prototyp 
 ## Version 1 und erste Probleme
