@@ -11,6 +11,8 @@ Inhalt:
 > * Avataranimation
 > * Systemarchitektur
 * [Prototyp](https://mocap.animaapp.io/desktop-1)
+* [Backlog](https://github.com/lnurtaev/VC_MotionCapture/projects/1)
 * [Dokumentation](https://github.com/lnurtaev/VC_MotionCapture/blob/main/Projekt1_Dokumentation.pdf)
 * [Präsentation](https://github.com/lnurtaev/VC_MotionCapture/blob/main/Wiki_Files/Pra%CC%88sentation.pdf)
 * [Arbeitsmatrix](https://github.com/lnurtaev/VC_MotionCapture/blob/main/Arbeitsmatrix.pdf)
+
