@@ -3,9 +3,9 @@ Im 2. Semester besteht das Team aus 3 Mitgliedern. In der Vorbereitungsphase wur
 Um die Domäne und zusammenhängende Elemente näher für die weitere Aufgabenverteilung bestimmen zu können, hat jedes Teammitglied ein Domänenmodell erstellt. Die Ergebnisse wurden verglichen und diskutiert, sodass ein einheitliches Domänenmodell skizziert werden konnte:
 ![Domänenmodell](https://github.com/lnurtaev/VC_MotionCapture/blob/main/Wiki_Bilder/domain-diagram.png)
 Des Weiteren konnten die im letzten Semester definierten Aufgaben im Backlog unterteilt werden:
-* Seitenstruktur übernimmt **Najla**
+* [Seitenstruktur](https://miro.com/app/board/o9J_loXB7-o=/?moveToWidget=3458764524913936982&cot=14) übernimmt **Najla**
 * Systemarchitektur übernimmt **Tristan**
-* Styleguide übernimmt **Lali**
+* [Styleguide](https://www.figma.com/file/7NWd1a0Ut26bEMulUynu5X/StyleGuide?node-id=0%3A1) übernimmt **Lali**
 
 ### 2. Aufgabenverteilung
 In einem weiteren Termin wurden weitere Details der Umsetzung besprochen. Daraus ging hervor, dass eine Unterteilung zwischen 
